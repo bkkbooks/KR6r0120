@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR6r0120/v1
+canonical_location: https://kanripo.org/bkk/KR6r0120/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 北魏僧惠生使西域記
+  identifiers:
+    alt_id:
+    - T51n2086
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T51/T51n2086.xml
+    old_id: T51n2086
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0120_000.yaml, hash: 'sha256:9c61976bb83b04e9cab8dc3d6c0d0fd7ac625a3872c6ebc9c20ad119cedfc697'}
+  - {seq: 1, filename: KR6r0120_001.yaml, hash: 'sha256:80499eb7c1ffdf74d68b724aacdd2062d64cb50d191cd28bac90342becd49a5c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6r0120_001.markers.yaml, hash: 'sha256:ad416b60d28d6025475d958dd67e492570ddec85b2c124f243713cf8ec7a8562'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0120_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 916
+  label: 北魏僧惠生使西域記
+  type: juan
+  level: 1
+hash: sha256:b0756135c6595dd974f05903999a49970457d8a10120d0da0a14091c715d690a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T
