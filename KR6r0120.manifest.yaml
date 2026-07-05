@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6r0120_000.yaml, hash: 'sha256:9c61976bb83b04e9cab8dc3d6c0d0fd7ac625a3872c6ebc9c20ad119cedfc697'}
-  - {seq: 1, filename: KR6r0120_001.yaml, hash: 'sha256:80499eb7c1ffdf74d68b724aacdd2062d64cb50d191cd28bac90342becd49a5c'}
+  - {seq: 1, filename: KR6r0120_001.yaml, hash: 'sha256:622e833bdf915b628d90f5268c7dde80de67dd019c13537c95d761cf9e0e47ac'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6r0120_001.markers.yaml, hash: 'sha256:ad416b60d28d6025475d958dd67e492570ddec85b2c124f243713cf8ec7a8562'}
+  - {seq: 0, role: markers, filename: assets/KR6r0120_000.markers.yaml, hash: 'sha256:1b41799cd4f3921dc630d6253d96c232c909ac02dbc8e3e0419a6157cdf04947'}
+  - {seq: 1, role: markers, filename: assets/KR6r0120_001.markers.yaml, hash: 'sha256:4f5ea0f9dc3756bc778782e4e74e9631936d6a4bb1272dce3abd7b20ac11b699'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 北魏僧惠生使西域記
   type: juan
   level: 1
-hash: sha256:b0756135c6595dd974f05903999a49970457d8a10120d0da0a14091c715d690a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:2b046385d3e68de7894cac8c150274949b82c77bba8b6ed4244d49d9e689ff2f
 editions:
 - short: T
