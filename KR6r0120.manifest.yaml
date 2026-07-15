@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6r0120/v1
 canonical_location: https://kanripo.org/bkk/KR6r0120/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 北魏僧惠生使西域記
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6r0120_000.yaml, hash: 'sha256:9c61976bb83b04e9cab8dc3d6c0d0fd7ac625a3872c6ebc9c20ad119cedfc697'}
-  - {seq: 1, filename: KR6r0120_001.yaml, hash: 'sha256:622e833bdf915b628d90f5268c7dde80de67dd019c13537c95d761cf9e0e47ac'}
+  - {seq: 1, filename: KR6r0120_001.yaml, hash: 'sha256:46862b9d98a014c96a0fbccebf073f8837ead6b4757e4e83f6806e353e4f3c98'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6r0120_000.markers.yaml, hash: 'sha256:1b41799cd4f3921dc630d6253d96c232c909ac02dbc8e3e0419a6157cdf04947'}
-  - {seq: 1, role: markers, filename: assets/KR6r0120_001.markers.yaml, hash: 'sha256:4f5ea0f9dc3756bc778782e4e74e9631936d6a4bb1272dce3abd7b20ac11b699'}
+  - {seq: 1, role: markers, filename: assets/KR6r0120_001.markers.yaml, hash: 'sha256:c32798ad378ddba48904a4bcbe7b413d9b59c65ac47d8a2f422fa6fb50907e6f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 北魏僧惠生使西域記
   type: juan
   level: 1
-hash: sha256:2b046385d3e68de7894cac8c150274949b82c77bba8b6ed4244d49d9e689ff2f
+hash: sha256:4431e2ae664e3ca336aed5c13e1deb513528bd9425db31b863d2d5a5212fd80e
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
